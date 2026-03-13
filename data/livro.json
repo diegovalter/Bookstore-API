@@ -1,0 +1,8 @@
+{
+  "userId": "user_id",
+  "collectionOfIsbns": [
+    {
+      "isbn": "livro_isbn"
+    }
+  ]
+}

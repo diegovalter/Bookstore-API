@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="bookstore.TestStore" time="9.019" tests="8" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Iterasys\Bookstore-API\target\test-classes;C:\Iterasys\Bookstore-API\target\classes;C:\Users\Diego\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.1\junit-jupiter-api-6.0.1.jar;C:\Users\Diego\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Diego\.m2\repository\org\junit\platform\junit-platform-commons\6.0.1\junit-platform-commons-6.0.1.jar;C:\Users\Diego\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Diego\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Diego\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.1\junit-jupiter-params-6.0.1.jar;C:\Users\Diego\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\Diego\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Diego\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Diego\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Diego\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Diego\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Diego\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Diego\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Diego\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Diego\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Diego\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\Diego\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Diego\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\Diego\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\Diego\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Diego\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\Diego\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
+    <property name="sun.java.command" value="C:\Users\Diego\AppData\Local\Temp\surefire6804206668663117248\surefirebooter-20260313120236235_3.jar C:\Users\Diego\AppData\Local\Temp\surefire6804206668663117248 2026-03-13T12-02-36_106-jvmRun1 surefire-20260313120236235_1tmp surefire_0-20260313120236235_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Iterasys\Bookstore-API\target\test-classes;C:\Iterasys\Bookstore-API\target\classes;C:\Users\Diego\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.1\junit-jupiter-api-6.0.1.jar;C:\Users\Diego\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Diego\.m2\repository\org\junit\platform\junit-platform-commons\6.0.1\junit-platform-commons-6.0.1.jar;C:\Users\Diego\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Diego\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Diego\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.1\junit-jupiter-params-6.0.1.jar;C:\Users\Diego\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\Diego\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Diego\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Diego\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Diego\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Diego\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Diego\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Diego\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Diego\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Diego\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Diego\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\Diego\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Diego\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\Diego\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\Diego\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Diego\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\Diego\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Diego"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Iterasys\Bookstore-API"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Diego\AppData\Local\Temp\surefire6804206668663117248\surefirebooter-20260313120236235_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
+    <property name="user.name" value="Diego"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Diego\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Diego\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="C:\Iterasys\Bookstore-API"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Users\Diego\bin;C:\QA\Git\mingw64\bin;C:\QA\Git\usr\local\bin;C:\QA\Git\usr\bin;C:\QA\Git\usr\bin;C:\QA\Git\mingw64\bin;C:\QA\Git\usr\bin;C:\Users\Diego\bin;C:\Users\Diego\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Diego\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\QA\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\QA\Git\cmd;C:\QA;C:\Users\Diego\AppData\Local\Android\Sdk;C:\Users\Diego\AppData\Local\Android\Sdk\platform-tools;C:\Users\Diego\AppData\Local\Android\Sdk\emulator;C:\Users\Diego\AppData\Local\Android\Sdk\cmdline-tools;C:\Program Files\Java\jdk-25\bin;C:\apache-maven-3.9.11\bin;C:\Program Files\Java\jdk-25\bin;?C;C:\QA\Git\apache-maven-3.9.11\bin;C:\Program Files\k6;C:\Users\Diego\AppData\Local\Programs\Python\Python314\Scripts;C:\Users\Diego\AppData\Local\Programs\Python\Python314;C:\Users\Diego\AppData\Local\Microsoft\WindowsApps;C:\Users\Diego\.dotnet\tools;C:\QA\Microsoft VS Code\bin;C:\Users\Diego\AppData\Roaming\npm;C:\Users\Diego\.vscode\extensions\vscjava.vscode-java-debug-0.58.5\bundled\scripts\noConfigScripts;C:\QA\Git\usr\bin\vendor_perl;C:\QA\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS-27"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="PostUser" classname="bookstore.TestStore" time="2.858">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://demoqa.com/Account/v1/User
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userName": "diego",
+    "password": "Fl12345@"
+}
+HTTP/1.1 201 Created
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:44 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"4f-94CRWIugiVbGlUhmm8C+NtsotDY"
+
+{
+    "userID": "8d13cb81-de42-45dd-b840-ff321a828547",
+    "username": "diego",
+    "books": [
+        
+    ]
+}
+]]></system-out>
+  </testcase>
+  <testcase name="PostToken" classname="bookstore.TestStore" time="1.532">
+    <system-out><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:46 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 269
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"10d-DkrVoEL6pcQNuJeP3MxuzKwC0z8"
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6ImRpZWdvIiwicGFzc3dvcmQiOiJGbDEyMzQ1QCIsImlhdCI6MTc3MzQxNDE2NX0.o1JcD-6u6HJq7BNZqL7xK1k4G5sxd-R-0Oi65n_3PXA",
+    "expires": "2026-03-20T15:02:45.602Z",
+    "status": "Success",
+    "result": "User authorized successfully."
+}
+]]></system-out>
+  </testcase>
+  <testcase name="LogarNaAPI" classname="bookstore.TestStore" time="0.002">
+    <system-out><![CDATA[Cadeado fechado! Estamos logados com o token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6ImRpZWdvIiwicGFzc3dvcmQiOiJGbDEyMzQ1QCIsImlhdCI6MTc3MzQxNDE2NX0.o1JcD-6u6HJq7BNZqL7xK1k4G5sxd-R-0Oi65n_3PXA
+]]></system-out>
+  </testcase>
+  <testcase name="AutorizarUsuario" classname="bookstore.TestStore" time="0.913">
+    <system-out><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 4
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"4-X/5TO4MPCKAyY0ipFgr6/IraRNs"
+
+true
+Usuário Autorizado
+]]></system-out>
+  </testcase>
+  <testcase name="GetUser" classname="bookstore.TestStore" time="1.375">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://demoqa.com/Account/v1/User/8d13cb81-de42-45dd-b840-ff321a828547
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:48 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"4f-h/pi3QL6J+5oZ8rPHHso2q38mpU"
+
+{
+    "userId": "8d13cb81-de42-45dd-b840-ff321a828547",
+    "username": "diego",
+    "books": [
+        
+    ]
+}
+]]></system-out>
+  </testcase>
+  <testcase name="GetLivros" classname="bookstore.TestStore" time="0.691">
+    <system-out><![CDATA[HTTP/1.1 200 OK
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:49 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 4514
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"11a2-8zfX++QwcgaCjSU6F8JP9fUd1tY"
+
+{
+    "books": [
+        {
+            "isbn": "9781449325862",
+            "title": "Git Pocket Guide",
+            "subTitle": "A Working Introduction",
+            "author": "Richard E. Silverman",
+            "publish_date": "2020-06-04T08:48:39.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 234,
+            "description": "This pocket guide is the perfect on-the-job companion to Git, the distributed version control system. It provides a compact, readable introduction to Git for new users, as well as a reference to common commands and procedures for those of you with Git exp",
+            "website": "http://chimera.labs.oreilly.com/books/1230000000561/index.html"
+        },
+        {
+            "isbn": "9781449331818",
+            "title": "Learning JavaScript Design Patterns",
+            "subTitle": "A JavaScript and jQuery Developer's Guide",
+            "author": "Addy Osmani",
+            "publish_date": "2020-06-04T09:11:40.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 254,
+            "description": "With Learning JavaScript Design Patterns, you'll learn how to write beautiful, structured, and maintainable JavaScript by applying classical and modern design patterns to the language. If you want to keep your code efficient, more manageable, and up-to-da",
+            "website": "http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/"
+        },
+        {
+            "isbn": "9781449337711",
+            "title": "Designing Evolvable Web APIs with ASP.NET",
+            "subTitle": "Harnessing the Power of the Web",
+            "author": "Glenn Block et al.",
+            "publish_date": "2020-06-04T09:12:43.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 238,
+            "description": "Design and build Web APIs for a broad range of clients—including browsers and mobile devices—that can adapt to change over time. This practical, hands-on guide takes you through the theory and tools you need to build evolvable HTTP services with Microsoft",
+            "website": "http://chimera.labs.oreilly.com/books/1234000001708/index.html"
+        },
+        {
+            "isbn": "9781449365035",
+            "title": "Speaking JavaScript",
+            "subTitle": "An In-Depth Guide for Programmers",
+            "author": "Axel Rauschmayer",
+            "publish_date": "2014-02-01T00:00:00.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 460,
+            "description": "Like it or not, JavaScript is everywhere these days-from browser to server to mobile-and now you, too, need to learn the language or dive deeper than you have. This concise book guides you into and through JavaScript, written by a veteran programmer who o",
+            "website": "http://speakingjs.com/"
+        },
+        {
+            "isbn": "9781491904244",
+            "title": "You Don't Know JS",
+            "subTitle": "ES6 & Beyond",
+            "author": "Kyle Simpson",
+            "publish_date": "2015-12-27T00:00:00.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 278,
+            "description": "No matter how much experience you have with JavaScript, odds are you don’t fully understand the language. As part of the \\\"You Don’t Know JS\\\" series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+            "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20&%20beyond"
+        },
+        {
+            "isbn": "9781491950296",
+            "title": "Programming JavaScript Applications",
+            "subTitle": "Robust Web Architecture with Node, HTML5, and Modern JS Libraries",
+            "author": "Eric Elliott",
+            "publish_date": "2014-07-01T00:00:00.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 254,
+            "description": "Take advantage of JavaScript's power to build robust web-scale or enterprise applications that are easy to extend and maintain. By applying the design patterns outlined in this practical book, experienced JavaScript developers will learn how to write flex",
+            "website": "http://chimera.labs.oreilly.com/books/1234000000262/index.html"
+        },
+        {
+            "isbn": "9781593275846",
+            "title": "Eloquent JavaScript, Second Edition",
+            "subTitle": "A Modern Introduction to Programming",
+            "author": "Marijn Haverbeke",
+            "publish_date": "2014-12-14T00:00:00.000Z",
+            "publisher": "No Starch Press",
+            "pages": 472,
+            "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+            "website": "http://eloquentjavascript.net/"
+        },
+        {
+            "isbn": "9781593277574",
+            "title": "Understanding ECMAScript 6",
+            "subTitle": "The Definitive Guide for JavaScript Developers",
+            "author": "Nicholas C. Zakas",
+            "publish_date": "2016-09-03T00:00:00.000Z",
+            "publisher": "No Starch Press",
+            "pages": 352,
+            "description": "ECMAScript 6 represents the biggest update to the core of JavaScript in the history of the language. In Understanding ECMAScript 6, expert developer Nicholas C. Zakas provides a complete guide to the object types, syntax, and other exciting changes that E",
+            "website": "https://leanpub.com/understandinges6/read"
+        }
+    ]
+}
+ISBN utilizdo: 9781449365035
+]]></system-out>
+  </testcase>
+  <testcase name="PostLivro" classname="bookstore.TestStore" time="0.922">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://demoqa.com/BookStore/v1/Books
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userId": "8d13cb81-de42-45dd-b840-ff321a828547",
+    "collectionOfIsbns": [
+        {
+            "isbn": "9781449365035"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 36
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"24-iscf5cm+Szh2zws8yxvWHSHn5B8"
+
+{
+    "books": [
+        {
+            "isbn": "9781449365035"
+        }
+    ]
+}
+]]></system-out>
+  </testcase>
+  <testcase name="GetUserLivro" classname="bookstore.TestStore" time="0.705">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://demoqa.com/Account/v1/User/8d13cb81-de42-45dd-b840-ff321a828547
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Server: nginx/1.17.10 (Ubuntu)
+Date: Fri, 13 Mar 2026 15:02:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 598
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"256-jPFWNGWE13K2Lw0oE1l5AFRTivw"
+
+{
+    "userId": "8d13cb81-de42-45dd-b840-ff321a828547",
+    "username": "diego",
+    "books": [
+        {
+            "isbn": "9781449365035",
+            "title": "Speaking JavaScript",
+            "subTitle": "An In-Depth Guide for Programmers",
+            "author": "Axel Rauschmayer",
+            "publish_date": "2014-02-01T00:00:00.000Z",
+            "publisher": "O'Reilly Media",
+            "pages": 460,
+            "description": "Like it or not, JavaScript is everywhere these days-from browser to server to mobile-and now you, too, need to learn the language or dive deeper than you have. This concise book guides you into and through JavaScript, written by a veteran programmer who o",
+            "website": "http://speakingjs.com/"
+        }
+    ]
+}
+]]></system-out>
+  </testcase>
+</testsuite>
